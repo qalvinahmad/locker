@@ -8,6 +8,8 @@
 
 [Watch the promo video](assets/promo.mp4)
 
+**[Live demo](https://locker-private.vercel.app)**
+
 ## Features
 
 - Locker search by item size and rental length
